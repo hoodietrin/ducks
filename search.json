@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mallard Duck Movement",
+    "section": "",
+    "text": "This project investigates the movement ecology of 52 Mallard ducks (Anas platyrhynchos) tracked with GPS collars between 2007 and 2017. All ducks were tagged at Lake Constance (Bodensee), a freshwater lake bordered by Germany, Switzerland, and Austria. The tracking dataset comes from Movebank, an open platform for animal tracking data, from research published by Korner, Sauter, Fiedler, and Jenni (2016).\nOur analysis highlights two key patterns in mallard activity:\n\nWhere they go: Most ducks remain resident around Lake Constance throughout the year, but several individuals undertake long-distance dispersals stretching hundreds of kilometers northeast into Central and Eastern Europe. Explore the geographic tracking fixes on the Map page.\nWhen they move: Ground speeds show that ducks spend most of their time resting or foraging at very low speeds, but active flight peaks during late summer (July and August) after the breeding and moulting seasons. See the monthly distributions on the Seasons page."
+  },
+  {
+    "objectID": "seasons.html",
+    "href": "seasons.html",
+    "title": "Seasons",
+    "section": "",
+    "text": "Picking joint bandwidth of 0.0381"
+  }
+]
